@@ -1,0 +1,15 @@
+artifact_uri: file:///content/Practica/mlflow/568786323053391264/699c2cbe5f1149819a8b0d6fb6c05bba/artifacts
+end_time: 1776206524459
+entry_point_name: ''
+experiment_id: '568786323053391264'
+lifecycle_stage: active
+run_id: 699c2cbe5f1149819a8b0d6fb6c05bba
+run_name: upset-grub-853
+run_uuid: 699c2cbe5f1149819a8b0d6fb6c05bba
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776206522573
+status: 3
+tags: []
+user_id: root

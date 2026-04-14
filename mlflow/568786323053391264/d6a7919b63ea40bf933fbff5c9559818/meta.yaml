@@ -1,0 +1,15 @@
+artifact_uri: file:///content/Practica/mlflow/568786323053391264/d6a7919b63ea40bf933fbff5c9559818/artifacts
+end_time: 1776206544104
+entry_point_name: ''
+experiment_id: '568786323053391264'
+lifecycle_stage: active
+run_id: d6a7919b63ea40bf933fbff5c9559818
+run_name: monumental-chimp-293
+run_uuid: d6a7919b63ea40bf933fbff5c9559818
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776206532942
+status: 3
+tags: []
+user_id: root
